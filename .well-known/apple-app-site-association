@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8Z26DV7UQD.io.github.zamsh.svitlo"],
+        "components": [
+          { "/": "/Svitlo_releases/place*", "comment": "Cherha: a shared place opens in the app" }
+        ]
+      }
+    ]
+  }
+}
