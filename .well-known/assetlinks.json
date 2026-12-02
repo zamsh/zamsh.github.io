@@ -1,10 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.zamsh.svitlo",
       "sha256_cert_fingerprints": [
+        "94:FF:55:09:DF:45:F9:14:69:F0:20:B9:7A:D8:A2:CF:F9:6F:9C:C8:47:E5:98:B9:FA:10:A6:E0:DD:75:4E:48",
         "A3:99:7A:EB:D3:C1:27:35:C9:87:71:2C:3B:92:FF:16:D6:9B:C8:4B:E2:C5:B9:AC:F1:4C:A0:59:43:E4:70:9E"
       ]
     }
